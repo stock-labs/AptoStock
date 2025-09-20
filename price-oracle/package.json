@@ -1,0 +1,14 @@
+{
+  "name": "aptostock-price-oracle",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts"
+  },
+  "dependencies": {
+    "bitget-api-node-sdk": "^2.1.4",
+    "dotenv": "^17.2.2",
+    "hono": "^4.9.8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
